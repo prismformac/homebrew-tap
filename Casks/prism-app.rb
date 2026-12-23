@@ -1,6 +1,6 @@
 cask "prism-app" do
-  version "0.27.1"
-  sha256 "e9da1dcb8e5fc644989a70175926c22c8de6c316eae1bb306eefe588f25b27fe"
+  version "1.0.0"
+  sha256 "b0534940dfa74bfd0f685101d26a7ed540ff2dae0142ccfc427867398b46ce82"
 
   url "https://download.prismformac.com/Prism-#{version}.dmg"
   name "Prism"
